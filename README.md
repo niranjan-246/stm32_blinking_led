@@ -164,8 +164,6 @@ void assert_failed(uint8_t *file, uint32_t line)
 }
 
 #endif
-## CIRCUIT DIAGRAM
-<img width="1351" height="947" alt="Screenshot 2026-10-28 104906" src="https://github.com/user-attachments/assets/3cc916f2-eb06-4b9c-84da-b1e9be016f7c" />
 
 ## CONNECTION
 <img width="420" height="761" alt="WhatsApp Image 2026-12-02 at 10 55 22 AM" src="https://github.com/user-attachments/assets/085eb5ba-013d-4532-a989-f5bff9752822" />
